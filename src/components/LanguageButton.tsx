@@ -21,7 +21,7 @@ function LanguageButton(){
     }
 
     // language list
-    let buttons:React.ReactNode[] =[]
+    const buttons:React.ReactNode[] =[]
     let currentLanguage = languages[0]
     languages.forEach((item,index)=>{
         let btnStyle:React.CSSProperties = {
@@ -46,8 +46,7 @@ function LanguageButton(){
     return(
         <Popover open={open} onOpenChange={setOpen} placement="bottomLeft" content={popoverContent}>
             <Button title={currentLanguage.name} type="text" icon={<Languages size={14} />}></Button>
-        </Popover>
-        
+        </Popover>        
     )
 
 }

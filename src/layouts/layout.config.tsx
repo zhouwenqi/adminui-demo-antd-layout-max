@@ -7,6 +7,7 @@ export const layoutConfig:LayoutConfig = {
     asideMenuInline:true,
     hideAsideMenuDataEmpty:true,
     largeBrand:true,    
+    menuIconSize: 18,
     brandInfo:{
         logo:<WardenLogo />,
         name:"Warden.vip",
