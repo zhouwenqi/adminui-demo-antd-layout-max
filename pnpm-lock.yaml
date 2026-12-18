@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@adminui-dev/antd-layout':
-        specifier: ^2.0.3
-        version: 2.0.3(@ant-design/colors@7.2.1)(antd@6.7.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nprogress@0.2.0)(react-dom@19.3.1(react@19.3.1))(react-intl@8.1.4(@types/react@19.3.4)(react@19.3.1)(typescript@5.9.3))(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        specifier: ^2.0.4
+        version: 2.0.4(@ant-design/colors@7.2.1)(antd@6.7.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nprogress@0.2.0)(react-dom@19.3.1(react@19.3.1))(react-intl@8.1.4(@types/react@19.3.4)(react@19.3.1)(typescript@5.9.3))(react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@ant-design/colors':
         specifier: ^7.2.1
         version: 7.2.1
@@ -40,7 +40,7 @@ importers:
         version: 8.1.4(@types/react@19.3.4)(react@19.3.1)(typescript@5.9.3)
       react-router:
         specifier: ^8.5.3
-        version: 8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     devDependencies:
       '@eslint/js':
         specifier: ^9.39.1
@@ -84,8 +84,8 @@ importers:
 
 packages:
 
-  '@adminui-dev/antd-layout@2.0.3':
-    resolution: {integrity: sha512-oBxfNZ/zASWogCfu0vVUaYYGOX9HcDgwCMNlm+gADf/6d4Pkl2GlI8FA+LquBwqehL+shCyHDRsoV40f77FhrA==}
+  '@adminui-dev/antd-layout@2.0.4':
+    resolution: {integrity: sha512-gNl85U+cON1kPY1cTwlsgfB3QHekIZguuGARgsj55BtkgC5sBH52hoM/ksd98Ms//5wHoKwY9k8f/G93cJ/+dg==}
     engines: {node: '>=22'}
     peerDependencies:
       '@ant-design/colors': '>=7.2.1'
@@ -1078,8 +1078,8 @@ packages:
   brace-expansion@1.1.22:
     resolution: {integrity: sha512-CKLDTuSsN0+r1ThM0WkzzBI7dnPI6xEGfa/JnVYIK9JNBA1N1NyPwXVHor//NKD/y3sDxp764sZdLhFK7pH8XQ==}
 
-  brace-expansion@5.1.4:
-    resolution: {integrity: sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==}
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
     engines: {node: 20 || >=22}
 
   browserslist@4.29.6:
@@ -1091,8 +1091,8 @@ packages:
     resolution: {integrity: sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ==}
     engines: {node: '>=6'}
 
-  caniuse-lite@1.0.30001833:
-    resolution: {integrity: sha512-XJcnnYFV24XmwtjzSWuL0kXxIzVT7o7V3FQevoF/jfMn4AYLhr3FGXAzUwyS82mXyVW6X9i9rb4SgB/jUPPYFA==}
+  caniuse-lite@1.0.30001835:
+    resolution: {integrity: sha512-IG9v1v4TDMba/t3JZ1D1z1N+t2WIkFg3OnHbYwKR0tgbFbDK86BjYKUF1tPV4AzSESzvrSEDCPHvNs6oL5oyww==}
 
   chalk@4.1.2:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
@@ -1149,8 +1149,8 @@ packages:
   echarts@5.6.0:
     resolution: {integrity: sha512-oTbVTsXfKuEhxftHqL5xprgLoc0k7uScAwtryCgWF6hPYFLRwOUHiFmHGCBKP5NPFNkDVopOieyUqYGH8Fa3kA==}
 
-  electron-to-chromium@1.5.507:
-    resolution: {integrity: sha512-uR9fQz2A5gviIOJueAb53QLIG6TnKByiRDREx3qSw1lNNt1shbwkMd6Is4VvZiJMvSadFtIq4GjmvDpp5HaNbw==}
+  electron-to-chromium@1.5.511:
+    resolution: {integrity: sha512-QNtMvwPwR+V6o22/rK59BeKI7BQSElZysdRb1jZUEYBMZ1B+5dGm2fVU2u0t0tyteFsu9oVTI41/M37GQpAWcA==}
 
   esbuild@0.28.2:
     resolution: {integrity: sha512-HKVLS8dvII+xoKW9kmqxbRKrnWEXfJJr/FZhhJmiqIB0e053QNYFqOBouTMO/k5sID4MvCiUCvv8b9M4h32wIA==}
@@ -1467,8 +1467,8 @@ packages:
     resolution: {integrity: sha512-QgT5//D3jfjJb6Gsjxv0Slpj23ip+HtOpnNgnb2S5zU3CB26G/IDPGoy4RJB42wzFE46DRsstbW6tKHoKbhAxw==}
     engines: {node: '>=0.10.0'}
 
-  react-router@8.5.4:
-    resolution: {integrity: sha512-3ZBpdF373JnGSbLLCleX0lLtBlazee2wglvSiyA1R0WARYs/hXHgWpkvkPBaysDYXnAYtRoaOsZtrwAV5SrQlQ==}
+  react-router@8.5.5:
+    resolution: {integrity: sha512-32uuYM/Yc647w2J5x/nbT+WNZbdoqGdUegH0Pg51nXEGdrt5VppHQzQ1V4cACcFMpdf00ohQw16eCGZwpJvATg==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
       '@types/react': '>=19.2.0'
@@ -1655,7 +1655,7 @@ packages:
 
 snapshots:
 
-  '@adminui-dev/antd-layout@2.0.3(@ant-design/colors@7.2.1)(antd@6.7.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nprogress@0.2.0)(react-dom@19.3.1(react@19.3.1))(react-intl@8.1.4(@types/react@19.3.4)(react@19.3.1)(typescript@5.9.3))(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@adminui-dev/antd-layout@2.0.4(@ant-design/colors@7.2.1)(antd@6.7.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nprogress@0.2.0)(react-dom@19.3.1(react@19.3.1))(react-intl@8.1.4(@types/react@19.3.4)(react@19.3.1)(typescript@5.9.3))(react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@adminui-dev/layout': 1.4.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@ant-design/colors': 7.2.1
@@ -1664,7 +1664,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       react-intl: 8.1.4(@types/react@19.3.4)(react@19.3.1)(typescript@5.9.3)
-      react-router: 8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react-router: 8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       tslib: 2.9.1
 
   '@adminui-dev/layout@1.4.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
@@ -2716,21 +2716,21 @@ snapshots:
       balanced-match: 1.0.2
       concat-map: 0.0.1
 
-  brace-expansion@5.1.4:
+  brace-expansion@5.1.6:
     dependencies:
       balanced-match: 4.0.4
 
   browserslist@4.29.6:
     dependencies:
       baseline-browser-mapping: 2.11.44
-      caniuse-lite: 1.0.30001833
-      electron-to-chromium: 1.5.507
+      caniuse-lite: 1.0.30001835
+      electron-to-chromium: 1.5.511
       node-releases: 2.0.69
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
   callsites@3.1.0: {}
 
-  caniuse-lite@1.0.30001833: {}
+  caniuse-lite@1.0.30001835: {}
 
   chalk@4.1.2:
     dependencies:
@@ -2778,7 +2778,7 @@ snapshots:
       tslib: 2.3.0
       zrender: 5.6.1
 
-  electron-to-chromium@1.5.507: {}
+  electron-to-chromium@1.5.511: {}
 
   esbuild@0.28.2:
     optionalDependencies:
@@ -3021,7 +3021,7 @@ snapshots:
   minimatch@11.0.13:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.1.4
+      brace-expansion: 5.1.6
 
   minimatch@3.1.5:
     dependencies:
@@ -3101,7 +3101,7 @@ snapshots:
 
   react-refresh@0.18.0: {}
 
-  react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@remix-run/route-pattern': 0.22.1
       cookie-es: 3.1.1
